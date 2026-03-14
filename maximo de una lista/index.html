@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maximo de una lista</title>
+</head>
+<body>
+    <h1>Maximo de una lista</h1>
+    <button onclick="maximo()">Calcular Maximo</button>
+    <script>
+        function maximo() {
+            let numero = [];
+            for (let i = 0; i < 5; i++) {
+                let entradanum = Number(prompt("Ingrese un numero" + (i + 1) + " de 5"));
+                numero.push(entradanum);
+            }
+            let maximo = numero[0];
+            for (let i = 1; i < numero.length; i++) {
+                if (numero[i] > maximo) {
+                    maximo = numero[i];
+                }
+            }
+            alert("El numero mas grande es: " + maximo);
+        }
+    </script>
+</body>
+</html>

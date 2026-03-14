@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>buscador en arrays</title>
+</head>
+<body>
+    <h1>Buscador en Arrays</h1>
+    <button onclick="buscarnombre()">Buscar Nombre</button>
+    <script>
+        function buscarnombre() {
+            let nombrelist = prompt("Ingrese un nombre para buscarlo si esta en el array");
+            let nombre = ['Juan', 'Maria', 'Pedro', 'Ana', 'Luis'];
+            for (let i = 0; i < nombre.length; i++) {
+                if (nombre[i] === nombrelist) {
+                    alert("El nombre " + nombrelist + " se encuentra en el array.");
+                    return true;
+                }
+            }
+            alert("El nombre " + nombrelist + " no se encuentra en el array.");
+            return false;
+        }
+    </script>
+</body>
+</html>

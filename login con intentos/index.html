@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login con intentos</title>
+</head>
+<body>
+    <h1>Login con intentos</h1>
+    <button onclick="login()">Iniciar sesión</button>
+    <script>
+        function login() {
+            let usuarioCorrecto = "admin";
+            let contraseñaCorrecta = "1234";
+            let intentos = 0;
+            while (intentos <3) {
+            let usuario = prompt("Ingrese su usuario:");
+            let contraseña = prompt("Ingrese su contraseña:");
+            if (usuario === usuarioCorrecto && contraseña === contraseñaCorrecta) {
+                alert("¡Bienvenido a la plataforma!");
+                return bienvenido;
+            } else {
+                intentos++;
+                alert("Usuario o contraseña incorrectos. Intento " + intentos + " de 3.");
+            }
+                if (intentos === 3) {
+                    alert("Has alcanzado el número máximo de intentos. Intenta nuevamente más tarde.");
+                    return false;
+                }
+            }
+        }
+    </script>
+</body>
+</html>

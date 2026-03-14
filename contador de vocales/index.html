@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de vocales</title>
+</head>
+<body>
+    <h1>Contador de vocales</h1>
+    <button onclick="contarvocales()">Contar vocales</button>
+    <script>
+        function contarvocales() {
+            let palabra = prompt("Escriba una palabra y contare las vocales A");
+            let contador = 0;
+            for (let i = 0; i < palabra.length; i++) {
+                if (palabra[i] === "a" || palabra[i] === "A") {
+                    contador++;
+                }
+            }
+            alert("La cantidad de vocales A es: " + contador);
+        }
+    </script>
+</body>
+</html>

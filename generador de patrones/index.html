@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>patrones</title>
+</head>
+<body>
+    <h1>Generador de patrones</h1>
+    <button onclick="generarpatron()">Generar patrón</button>
+    <script>
+        function generarpatron() {
+            let cantidad = parseInt(prompt("Ingrese la cantidad de asteriscos para el patrón:"));
+            let patron = "";
+            for (let i = 0; i < cantidad; i++) {
+                patron = patron + "*";
+                console.log(patron);
+
+            }
+        }
+    </script>
+</body>
+</html>

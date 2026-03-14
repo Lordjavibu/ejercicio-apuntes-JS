@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inversor de Strings</title>
+</head>
+<body>
+    <h1>Inversor de Strings</h1>
+    <button onclick="inversorstr()">Invertir String</button>
+    <script>
+        function inversorstr() {
+            let palabra = prompt("Dime una palabra y te la devuelvo al revés");
+            for (let i = palabra.length - 1; i >= 0; i--) {
+                alert("Letra: " + palabra[i]);
+            }
+        }
+    </script>
+</body>
+</html>

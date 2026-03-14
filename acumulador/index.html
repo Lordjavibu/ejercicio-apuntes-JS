@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>acumulador</title>
+</head>
+<body>
+    <h1>Acumulador</h1>
+    <button onclick="acumulador()">Iniciar acumulador</button>
+    <script>
+        function acumulador() {
+          let suma = 0;
+          let numero;
+          while (numero !==0) {
+            numero = Number(prompt("Ingrese un número para acumular ( escriba 0 para finalizar la acumulacion):"));
+            if (Number.isNaN(numero)) {
+              alert("Por favor, ingrese un número válido.");
+            } else {
+              suma += numero;
+            }
+          }
+          alert("La suma acumulada es: " + suma);
+        }
+    </script>
+</body>
+</html>
